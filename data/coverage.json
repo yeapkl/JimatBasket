@@ -1,8 +1,8 @@
 {
- "asOf": "2026-11-29",
+ "asOf": "2026-12-01",
  "stores_with_recent_prices": 1830,
- "items_with_recent_prices": 334,
- "median_items_per_store": 100.0,
+ "items_with_recent_prices": 333,
+ "median_items_per_store": 101.0,
  "keep_per_state": 12,
  "premise_types": [
   {
@@ -444,8 +444,8 @@
   "Terengganu": 118,
   "Selangor": 110,
   "Pulau Pinang": 103,
-  "Kedah": 97,
-  "Negeri Sembilan": 51,
+  "Kedah": 96,
+  "Negeri Sembilan": 52,
   "Melaka": 46,
   "Perlis": 32,
   "W.P. Putrajaya": 26,
