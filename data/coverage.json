@@ -1,8 +1,8 @@
 {
- "asOf": "2026-12-06",
- "stores_with_recent_prices": 1830,
- "items_with_recent_prices": 333,
- "median_items_per_store": 100.5,
+ "asOf": "2026-12-07",
+ "stores_with_recent_prices": 1832,
+ "items_with_recent_prices": 336,
+ "median_items_per_store": 103.0,
  "keep_per_state": 12,
  "premise_types": [
   {
@@ -48,7 +48,7 @@
   {
    "premise_type": "Pasar Mini",
    "included": true,
-   "premises": 926
+   "premises": 927
   },
   {
    "premise_type": "Pasar Raya / Supermarket",
@@ -74,7 +74,7 @@
  "chains": [
   {
    "chain": "Independent",
-   "stores": 1059,
+   "stores": 1061,
    "states": 16,
    "types": "hypermarket, minimart, supermarket"
   },
@@ -443,8 +443,8 @@
   "Perak": 157,
   "Terengganu": 118,
   "Selangor": 110,
-  "Pulau Pinang": 103,
-  "Kedah": 96,
+  "Pulau Pinang": 104,
+  "Kedah": 97,
   "Negeri Sembilan": 52,
   "Melaka": 46,
   "Perlis": 32,
