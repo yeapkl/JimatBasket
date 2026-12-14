@@ -1,8 +1,8 @@
 {
- "asOf": "2026-12-13",
+ "asOf": "2026-12-14",
  "stores_with_recent_prices": 1829,
- "items_with_recent_prices": 333,
- "median_items_per_store": 90.0,
+ "items_with_recent_prices": 335,
+ "median_items_per_store": 94.0,
  "keep_per_state": 12,
  "premise_types": [
   {
