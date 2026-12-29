@@ -1,8 +1,8 @@
 {
- "asOf": "2026-12-27",
- "stores_with_recent_prices": 1830,
- "items_with_recent_prices": 337,
- "median_items_per_store": 91.0,
+ "asOf": "2026-12-28",
+ "stores_with_recent_prices": 1833,
+ "items_with_recent_prices": 338,
+ "median_items_per_store": 102.0,
  "keep_per_state": 12,
  "premise_types": [
   {
@@ -74,7 +74,7 @@
  "chains": [
   {
    "chain": "Independent",
-   "stores": 1060,
+   "stores": 1063,
    "states": 16,
    "types": "hypermarket, minimart, supermarket"
   },
@@ -437,18 +437,18 @@
   "Sarawak": 196,
   "Johor": 193,
   "Kelantan": 176,
-  "Pahang": 173,
+  "Pahang": 174,
   "Sabah": 173,
-  "W.P. Kuala Lumpur": 163,
+  "W.P. Kuala Lumpur": 164,
   "Perak": 157,
   "Terengganu": 118,
   "Selangor": 109,
-  "Pulau Pinang": 104,
+  "Pulau Pinang": 106,
   "Kedah": 97,
   "Negeri Sembilan": 52,
   "Melaka": 46,
   "Perlis": 32,
-  "W.P. Putrajaya": 27,
+  "W.P. Putrajaya": 26,
   "W.P. Labuan": 14
  }
 }
